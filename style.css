@@ -1,41 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;700&display=swap");
+
+/* ===== My portfolio stylesheet ===== */
+* {
+  box-sizing: border-box;
+}
+
 body {
-  background: mistyrose;
-  color: darkviolet;
-}
-p {
-  font-family:serif;
-  margin: 10px;
-  font-size: 14px;
-}
-h1 {font-family: sans-serif
-  font-weight:lighter;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f4ff;
+  color: #2b2d42;
+  line-height: 1.6;
 }
 
-h2 {font-style: italic;
-  font-weight: lighter;
+h1,
+h2,
+h3 {
+  font-family: "Archivo Black", sans-serif;
 }
 
+a {
+  color: #3c096c;
 }
 
-h3 { 
-    
-}
-h4 {
-  font-family: sans-serif
-}
-h5 {
-  font-family:serif;
-  text-align: right;
-}
-h6 {
-  font-style: italic;
+/* ----- Nav bar ----- */
+header {
+  background-color: #3c096c;
 }
 
-hr {
-  width: 100%;
+nav {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
 }
-img {
-  width: 300px;
-  border-radius: 20px;
-  margin: 10px;
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+/* ----- Portfolio home page ----- */
+
+.hero {
+  background-color: #3c096c;
+  color: #ffffff;
+  padding: 48px 32px;
+  border-radius: 16px;
+}
+
+.hello {
+  color: #8aba2c;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 48px;
+  margin: 8px 0;
+}
+
+.about,
+.featured,
+.all-work {
+  padding: 24px 0;
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  border-top: 6px solid #8aba2c;
+}
+
+.card a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.work-links {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+.work-links a {
+  display: inline-block;
+  border: 2px solid #3c096c;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
 }
