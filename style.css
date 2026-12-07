@@ -79,7 +79,7 @@ main {
 
 .hero h1 {
   color: #ffffff;
-  font-size: 48px;
+  font-size: 40px;
   margin: 8px 0;
 }
 
@@ -122,7 +122,7 @@ main {
   display: inline-block;
   border: 2px solid #3c096c;
   font-weight: bold;
-  padding: 8px 18px;
+  padding: 7px 18px;
   border-radius: 999px;
   text-decoration: none;
 }
